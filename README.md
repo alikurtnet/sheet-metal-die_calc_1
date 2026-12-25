@@ -31,8 +31,8 @@
 
 | Uygulama / Tool | Dosya Adı / File Name | Rapor / Report |
 | :--- | :--- | :--- |
-| 🛠️ Kalıp Hesaplama 1 (TR) | `Delme-Kesme-Kaliplari-1-Kur.exe` | [🔍 İncele](https://www.virustotal.com/gui/file/2866d0947d45c89e20c88b2b07c4b30cd5fb30911059f92b352f84366ad04182/detection) |
-| 🛠️ Die Calculation 1 (EN) | `Sheet-Metal-Die-Calc-1.exe` | [🔍 İncele](https://www.virustotal.com/gui/file/73d6ccdd9f95ef6bdb602121244effb7617b3f65a3feb0a87d4c3263d14e688e/detection) |
+| 🛠️ Kalıp Hesaplama 1 (TR) | `Delme-Kesme-Kaliplari-1-Kur.exe` | [🔍 İncele](https://www.virustotal.com/gui/file/d880c0e65b8ddb6bf8f3298a8abeda7e37078a574154aee8565a653fc5eae003/detection) |
+| 🛠️ Die Calculation 1 (EN) | `Sheet-Metal-Die-Calc-1.exe` | [🔍 İncele](https://www.virustotal.com/gui/file/cec75df5e0b378a1e5f4326ba0cfd72f535f1ccc091773280945a157e95a18ed/detection) |
 | 🛠️ Kalıp Hesaplama 2 (TR) | `Delme-Kesme-Kaliplari-2-Kur.exe` | [🔍 İncele](https://www.virustotal.com/gui/file/83068e94592e02f4b6fab3282c1abd723c10d613b4af9347d74261f01899f7ec/detection) |
 | 🛠️ Die Calculation 2 (EN) | `Sheet-Metal-Die-Calc-2.exe` | [🔍 İncele](https://www.virustotal.com/gui/file/b79efa7fcddb123d9adb08d5c4e7784633aba8ede51f0c4bb4067704169d08b3/detection) |
 
