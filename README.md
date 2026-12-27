@@ -42,8 +42,9 @@
 
 ### 🛠️ Sac-Metal Kalıp Hesaplama Modül-1
 * [**İndir (Kurumsal - TR): Delme-Kesme-Kaliplari-1-Kur-Beta.exe**](https://github.com/alikurtnet/sheet-metal-die_calc_1/releases/download/v1.0.0/Delme-Kesme-Kaliplari-1-Kur-Beta.exe)
-* [**İndir (Kurumsal - TR): Delme-Kesme-Kaliplari-1-Kur.exe**](https://github.com/alikurtnet/sheet-metal-die_calc_1/releases/download/v1.0.0/Delme-Kesme-Kaliplari-1-Kur.exe)
 * [**Download (Private - EN): Sheet-Metal-Die-Calc-1-Beta.exe**](https://github.com/alikurtnet/sheet-metal-die_calc_1/releases/download/v1.0.0/Sheet-Metal-Die-Calc-1-Beta.exe)
+
+* [**İndir (Kurumsal - TR): Delme-Kesme-Kaliplari-1-Kur.exe**](https://github.com/alikurtnet/sheet-metal-die_calc_1/releases/download/v1.0.0/Delme-Kesme-Kaliplari-1-Kur.exe)
 * [**Download (Private - EN): Sheet-Metal-Die-Calc-1.exe**](https://github.com/alikurtnet/sheet-metal-die_calc_1/releases/download/v1.0.0/Sheet-Metal-Die-Calc-1.exe)
 
 ### 🛠️ Sac-Metal Kalıp Hesaplama Modül-2
